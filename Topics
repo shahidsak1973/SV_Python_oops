@@ -1,0 +1,28 @@
+Inner function
+Decorator
+Static variables
+Class variables
+static method
+class menthod
+instance method
+
+
+Inheritance
+single
+multilevel
+multiple
+MRO order (Method resolution order)
+every class inherits the object class
+super method
+
+polymorphism
+
+Operator Overloading
+int.__add__(a,b)
+a.__add__(b)
+
+int a = 5
+print(a.__str__())
+For this, we’ll use special (dunder) methods such as _add_(), _str_(), _gt_(), and others.
+
+Abstract methods & Classes
