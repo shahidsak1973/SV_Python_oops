@@ -26,3 +26,6 @@ print(a.__str__())
 For this, we’ll use special (dunder) methods such as _add_(), _str_(), _gt_(), and others.
 
 Abstract methods & Classes
+
+Decoraters used
+@abstract method, @classmethod
